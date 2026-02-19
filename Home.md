@@ -9,5 +9,6 @@ So it's easy to **write** and _read_
 Code block
 ```
 And [link to Readme](https://github.com/rmakars-sebes/working-repository/blob/main/README.md) in another repository
+
 Or [link to Readme](https://github.com/rmakars-sebes/documentation-example/blob/main/README.md) in this repository
 

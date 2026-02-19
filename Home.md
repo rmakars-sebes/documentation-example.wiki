@@ -4,6 +4,7 @@ Welcome to the documentation-example wiki!
 ## Wiki's example
 ### It's markdown
 So it's easy to **write** and _read_
+
 `Here is a code line` and
 ```
 Code block
